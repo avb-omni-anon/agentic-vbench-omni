@@ -1,0 +1,8 @@
+__pycache__/
+.DS_Store
+tasks/*/provenance/builders/cache/
+tasks/*/environment/robot/assets/libero/
+tasks/*/environment/robot/assets/LICENSE-LIBERO
+tasks/*/environment/media/*
+!tasks/*/environment/media/SHA256SUMS.txt
+!tasks/*/environment/media/.gitkeep

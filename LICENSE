@@ -1,0 +1,28 @@
+AgenticVBench-Omni: anonymous artifact for peer review
+
+Copyright (c) 2026 the authors of the submission this artifact accompanies.
+All rights reserved.
+
+1. Review use. Reviewers, area chairs and other members of the programme
+   committee of the venue considering the submission may download, run and
+   modify these materials for the sole purpose of evaluating that submission.
+
+2. No other use. Until a public licence replaces this notice, these materials
+   may not be redistributed or re-hosted, in whole or in part, or used for any
+   other purpose.
+
+3. No training. These materials, including task instructions, ground truth
+   and verifiers, must not be used to train, fine-tune or otherwise develop
+   machine-learning models, and must not be included in training corpora.
+
+4. Third-party material. This notice covers only material written by the
+   authors. Material from third parties, and material derived from sources
+   under share-alike or copyleft terms, remains under the terms stated in the
+   task's NOTICE, ATTRIBUTION.md or SPEC.md, which take precedence over this
+   notice.
+
+5. A public licence will replace this notice when the review ends.
+
+THE MATERIALS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
